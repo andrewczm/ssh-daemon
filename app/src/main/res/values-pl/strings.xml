@@ -1,1 +1,95 @@
+<resources>
 
+    <string name="app_name">SshDaemon</string>
+
+    <string name="fingerprints_label_text">Fingerprints</string>
+
+    <string name="select_network_interface">Network Interface</string>
+
+    <string name="port_label_text">port</string>
+
+    <string name="default_port_value">8022</string>
+
+    <string name="default_user_value">user</string>
+
+    <string name="default_password_value">password</string>
+
+    <string name="generate">Generate</string>
+
+
+    <string name="password_authentication_enabled">Password enabled</string>
+
+    <string name="sftp_root_path">Root path</string>
+
+    <string name="read_only">read-only</string>
+    <string name="keep_screen_on">Keep screen on while running</string>
+    <string name="start_on_launch">Start server when app opens</string>
+
+    <string name="starts_stops_server">Starts/Stops server</string>
+
+    <string name="shows_key_based_authentication_enabled_disabled">Shows key based authentication enabled/disabled</string>
+    <string name="server_status_running">Running</string>
+    <string name="server_status_stopped">Stopped</string>
+
+    <string name="public_key_auth_configured_title" translatable="false">Public Key Authentication</string>
+    <string name="public_key_auth_not_configured_title" translatable="false">Public Key Authentication Not Configured</string>
+    <string name="public_key_auth_not_configured_message" translatable="false">Create file:\n\n%1$s\n\nThen paste your public key (one per line)\n\nSupported key types:\n• ssh-rsa\n• ssh-ed25519</string>
+    <string name="copy_path" translatable="false">Copy Path</string>
+    <string name="path_copied" translatable="false">Path copied to clipboard</string>
+
+    <plurals name="public_key_auth_configured_message" translatable="false">
+        <item quantity="one">✓ %1$d key loaded from:\n\n%2$s</item>
+        <item quantity="other">✓ %1$d keys loaded from:\n\n%2$s</item>
+    </plurals>
+
+    <string name="local_network_permission_title">Local network access required</string>
+    <string name="local_network_permission_message">SSH Daemon needs the local network permission to accept SSH connections from other devices on your Wi‑Fi or local network.\n\nOn Android 17 and newer this permission cannot be granted from a normal permission dialog — it has to be enabled in system settings.\n\nGrant “Local network devices” on the next screen to allow incoming connections.</string>
+    <string name="local_network_permission_open_settings">Open settings</string>
+
+    <string name="acra_toast_text">Oops! Something went wrong. Please send a bug report.</string>
+    <string name="mail_subject">Crash report for SshDaemon</string>
+    <string name="mail_body"><![CDATA[
+                            Oops! Something went wrong.\n\n
+
+                            Attached is the detailed crash report.\n\n
+
+                            Please help me understand and fix this by describing how to reproduce it:\n\n
+
+                            Steps to reproduce:\n
+                            1.\n\n
+                            2.\n\n
+                            3.\n\n
+
+                            What I expected:\n\n
+                            What actually happened:\n\n
+
+                            Extra info (optional):\n\n
+                            • Device:\n
+                            • Android version:\n
+                            • Other notes:\n\n
+
+                            Thank you so much for taking the time to report this!\n\n
+
+                            Best regards,
+                            ]]></string>
+
+    <string name="battery_optimization_title">Disable battery optimization</string>
+    <string name="battery_optimization_message">Battery optimization can slow down or pause SSH/SFTP transfers, especially when the screen is off.\n\nFor full transfer speed, select SSH Daemon on the next screen and set it to “Not optimized” (or “Unrestricted”).</string>
+    <string name="service_time_limit_reached">Stopped: Android limits background data transfers to 6 hours per day. Open the app to restart the server.</string>
+
+    <!-- Main screen (Material 3 layout) -->
+    <string name="start_server">Start server</string>
+    <string name="stop_server">Stop server</string>
+    <string name="section_connection">Connection</string>
+    <string name="section_authentication">Authentication</string>
+    <string name="section_options">Options</string>
+    <string name="status_stopped_hint">Press “Start server” to accept connections.</string>
+    <string name="listening_on">Listening on %1$s</string>
+    <string name="fingerprint_copied">Fingerprint copied</string>
+    <string name="key_status_none">No authorized keys</string>
+    <string name="key_status_details">Tap for details</string>
+    <plurals name="key_status_loaded">
+        <item quantity="one">%d authorized key</item>
+        <item quantity="other">%d authorized keys</item>
+    </plurals>
+</resources>
